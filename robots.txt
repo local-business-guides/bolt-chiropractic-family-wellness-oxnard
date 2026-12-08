@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/bolt-chiropractic-family-wellness-oxnard/sitemap.xml
+Sitemap: https://local-business-guides.github.io/bolt-chiropractic-family-wellness-oxnard/news-sitemap.xml
